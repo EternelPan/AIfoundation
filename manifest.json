@@ -1,0 +1,9 @@
+{
+  "name": "中世纪像素RPG",
+  "short_name": "像素RPG",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#1a1a2e",
+  "theme_color": "#2d5016",
+  "lang": "zh-CN"
+}
